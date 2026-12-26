@@ -1,0 +1,12 @@
+osm_id,name,facility_type,latitude,longitude,nearest_road_node,snap_distance_m
+node/4251879990,Qazi Medical Centre,hospital,34.2001513,72.0689419,862867662,25.97
+node/5221900025,B Division Police Station,police,34.1895335,72.0622759,13275184643,9.68
+node/6493235585,Police Lines Mardan,police,34.1944022,72.0304925,13849993070,47.5
+node/7105268185,District Head Q,hospital,34.1914888,72.0458214,6504611202,57.08
+node/8280575121,Makka Eye Hospital,hospital,34.1897462,72.0325957,11169886460,56.82
+node/8380396218,Mayar Police Station,police,34.173414,72.0768793,857839273,12.18
+node/8624885418,Mardan Children Hospital,hospital,34.1916901,72.0485264,862868547,14.69
+way/302967762,Combined Military Hospital,hospital,34.1999341,72.0438936,1944498075,78.49
+way/338587842,City Police Station,police,34.1952698,72.0376447,4485691226,36.12
+way/338589000,District Head Quarter Hospital,hospital,34.1903426,72.046024,862867952,110.09
+way/338589001,District Head Quarter Hospital,hospital,34.1927458,72.0466053,9588765711,26.34
